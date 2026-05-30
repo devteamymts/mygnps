@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Card Slider</title>
+  <!-- font awesome  -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta2/css/all.min.css"
+    integrity="sha512-YWzhKL2whUzgiheMoBFwW8CKV4qpHQAEuvilg9FAn5VJUDwKZZxkJNuGM4XkWuk94WCrrwslk8yWNGmY1EduTA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <!-- slick css  -->
+  <link rel="stylesheet" href="css/slick.css" />
+  <!-- bootstrap css  -->
+  <link rel="stylesheet" href="css/bootstrap.min.css" />
+  <!-- main css  -->
+  <link rel="stylesheet" href="css/style.css" />
+  <!-- media css  -->
+  <link rel="stylesheet" href="css/media.css" />
+
+  <style>
+    .slick-slide {
+      width: 700px;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- brand slider starts  -->
+  <section id="card-slider">
+    <div id="mySlider" class="card-slider">
+      <div class="card-item bg-danger">
+        <img src="./asset/gnps.webp" alt="">
+        <button type="button" class="progress-to-next">Next</button>
+      </div>
+      <div class="card-item bg-info">
+        <button type="button" class="progress-to-next">Next</button>
+      </div>
+      <div class="card-item bg-success">
+        <button type="button" class="progress-to-next">Next</button>
+      </div>
+      <div class="card-item bg-dark">
+        <button type="button" class="progress-to-next">Next</button>
+      </div>
+    </div>
+  </section>
+  <!-- brand slider ends  -->
+
+  <!-- script linking  -->
+  <script src="js/jquery-2.2.4.min.js"></script>
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/slick.min.js"></script>
+  <script src="js/custom.js"></script>
+</body>
+
+</html>

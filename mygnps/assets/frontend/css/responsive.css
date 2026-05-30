@@ -1,0 +1,281 @@
+@media (min-width: 1400px) {
+    .container, .container-lg, .container-md, .container-sm, .container-xl, .container-xxl {
+        max-width: 1290px;
+    }
+}
+@media only screen and (max-width: 1366px) {
+.contact-box h4 {
+    font-size: 22px;
+}
+h2.shadow-title {
+    font-size: 50px;
+}
+}
+@media only screen and (max-width: 1024px) {
+.team-block .team-content h3 {
+    font-size: 20px;
+}
+ul.nav.nav-pills li.nav-item button.nav-link {
+    font-size: 20px;
+}
+.plus-content-image-row .plus-content-image-block, .plus-content-image-row .plus-content-image-block.large {
+    width: calc(50% - 10px);
+}
+}
+@media only screen and (max-width: 900px) {
+    header nav.navbar.navbar-expand {
+    position: fixed;
+    left: 0;
+    width: 300px;
+    height: 100vh;
+    background: #001f3d;
+    top: 0;
+    display: block;
+    padding: 30px;
+    transition: 0.4s;
+    transform: translateX(-100%);
+}
+.plus-content-image-row .plus-content-image-block, .plus-content-image-row .plus-content-image-block.large {
+    width: 100%;
+}
+.table-responsive table {
+    width: max-content;
+}
+.facility-box img {
+    height: 40px;
+    width: auto;
+}
+
+.facility-box {
+    padding: 20px 7px 15px 7px;
+}
+header .collapse.navbar-collapse ul.navbar-nav {
+    display: grid;
+}
+
+header .collapse.navbar-collapse {
+    display: block !important;
+}
+
+header .collapse.navbar-collapse ul.navbar-nav li.nav-item a.btn.btn-primary {
+    background: #fff;
+    color: #001f3d;
+}
+
+nav.navbar.navbar-expand {}
+
+nav.active.navbar.navbar-expand {
+    transform: translateX(0);
+}
+
+header.scrolled .collapse.navbar-collapse ul.navbar-nav li.nav-item a.nav-link {
+    color: #fff;
+}
+button.menu-toggle-btn {
+    background: #001f3d;
+    border: none;
+    padding: 5px 10px;
+    width: 60px;
+    text-align: center;
+    justify-content: center;
+    float: right;
+}
+
+button.menu-toggle-btn svg {
+    width: 30px;
+    color: #fff;
+}
+    button.menu-toggle-btn svg.close-menu {
+    display: none;
+}
+    button.menu-toggle-btn.active svg.close-menu {
+    display: block;
+}
+    button.menu-toggle-btn.active svg.open-menu {
+    display: none;
+}
+.footer-widget ul {
+    grid-template-columns: repeat(1, 1fr);
+}
+h2.shadow-title {
+    font-size: 30px;
+}
+.link-image-box h3 {
+    font-size: 20px;
+    bottom: 20px;
+}
+.notice-board-block .content h3 {
+    font-size: 24px;
+}
+.main-banner .banner-content .text h1 {
+    font-size: 30px;
+}
+
+.main-banner.inner-bg {
+    min-height: 300px;
+}
+
+.team-block .team-image {
+    width: 150px;
+    height: 150px;
+}
+
+.team-block .team-image img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+}
+
+.team-block .team-content {
+    width: calc(100% - 160px);
+}
+
+.team-block {
+    align-items: start;
+}
+}
+@media only screen and (max-width: 480px) {
+    header .top-header ul.nav {
+    justify-content: start;
+    gap: 10px;
+}
+
+header .top-header ul.nav li a {
+    font-size: 14px;
+}
+
+header .logo img {
+    width: 110px;
+}
+button.menu-toggle-btn {
+    padding: 5px;
+    width: 40px;
+}
+
+button.menu-toggle-btn svg {
+    width: 20px;
+}
+footer .copyright p {
+    font-size: 13px;
+}
+
+footer {
+    padding-top: 25px;
+}
+
+footer .copyright {
+    padding: 18px 0 20px 0;
+}
+
+.footer-widget ul li a {
+    font-size: 14px;
+}
+.main-banner .banner-content .text h1 {
+    font-size: 18px;
+}
+
+html, body {
+    font-size: 14px;
+}
+.section-space {
+    padding: 30px 0;
+}
+
+.section-title h2 {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.btn {
+    font-size: 14px;
+    padding: 5px 30px;
+    height: auto;
+}
+
+.notice-board-block {
+    gap: 20px;
+}
+
+.notice-board-block .icon {
+    width: 50px;
+}
+
+.notice-board-block .icon img {
+    width: 100%;
+    height: auto;
+}
+
+.notice-board-block .content h3 {
+    font-size: 20px;
+}
+.image {}
+
+.alumni-box {
+    height: auto;
+}
+
+.alumni-box .content {
+    padding: 40px 20px;
+}
+iframe.fbframe {
+    height: 300px !important;
+}
+iframe.fbframe {
+    height: 300px !important;
+}
+
+.contact-box {
+    min-height: auto;
+}
+
+.contact-box h4 {
+    font-size: 17px;
+}
+.main-banner .image {
+    height: 260px;
+}
+
+.main-banner .image img {
+    height: 100%;
+    object-fit: cover;
+}
+.main-banner.inner .banner-content {
+    bottom: 10px;
+}
+.main-banner.inner-bg {
+    min-height: 170px;
+}
+
+.team-block {
+    display: grid;
+}
+
+.team-block .team-content {
+    padding: 0;
+    margin-top: 20px;
+    width: 100%;
+}
+
+.team-block .team-image {
+    height: auto;
+}
+.row.reverse-content {
+    flex-direction: column-reverse;
+}
+.main-banner.inner.blank {
+    min-height: 70px;
+}
+ul.nav.nav-pills li.nav-item button.nav-link {
+    font-size: 13px;
+    padding: 14px 20px 7px 20px;
+}
+.table-section table thead th {
+    padding: 10px 10px;
+    font-size: 14px;
+}
+
+.table-section table tbody td {
+    font-size: 14px;
+    padding: 10px;
+}
+}
